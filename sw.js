@@ -1,4 +1,4 @@
-const CACHE_NAME = "sand-ritual-v1";
+const CACHE_NAME = "sand-ritual-v2-mobile-large";
 const ASSETS = [
   "./",
   "./index.html",

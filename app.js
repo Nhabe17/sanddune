@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const COLS = 160, ROWS = 120, CELL = 4;
+  const COLS = 128, ROWS = 192, CELL = 4;
   const W = COLS * CELL, H = ROWS * CELL;
   const EMPTY = 0, SAND = 1, WALL = 2;
 

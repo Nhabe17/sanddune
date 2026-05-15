@@ -32,3 +32,8 @@ A PWA install needs the files to be served over `https://` or `localhost`; Andro
 - `manifest.webmanifest` — Android install metadata
 - `sw.js` — offline cache for hosted PWA use
 - `icon-192.png`, `icon-512.png` — Android icons
+
+
+## Mobile layout update
+
+This version uses a portrait 2:3 game board so the playable area fills much more of an Android phone screen. If you have already installed an older version, refresh the page once or reinstall the PWA so Chrome picks up the updated service worker cache.
