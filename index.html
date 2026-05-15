@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#030210" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Sand Ritual</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app" aria-label="Sand Ritual game">
+    <header class="topbar">
+      <div class="eyebrow">✦ Sand Ritual ✦</div>
+      <h1 id="levelTitle">Choose a Ritual</h1>
+      <p id="levelHint">Draw one continuous line through the numbered nodes before the sand fills the chamber.</p>
+    </header>
+
+    <section class="game-area" aria-label="Game board">
+      <canvas id="game" width="640" height="480" aria-label="Sand Ritual canvas"></canvas>
+      <div id="touchCatcher" aria-hidden="true"></div>
+    </section>
+
+    <section id="hud" class="hud" aria-live="polite"></section>
+
+    <section id="screen" class="screen" aria-live="assertive"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
